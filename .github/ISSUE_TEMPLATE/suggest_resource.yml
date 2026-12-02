@@ -1,0 +1,31 @@
+name: Suggest a resource
+description: Propose a free study resource for a certification
+labels: [resource]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Resource URL
+    validations:
+      required: true
+  - type: input
+    id: cert
+    attributes:
+      label: Which certification(s) does it help with?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful? (one or two lines)
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Checklist
+      options:
+        - label: It is free, or has a meaningful free tier
+          required: true
+        - label: It is not an affiliate or referral link
+          required: true

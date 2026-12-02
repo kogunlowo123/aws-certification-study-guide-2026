@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official AWS Certification information
+    url: https://aws.amazon.com/certification/
+    about: The authoritative source for exam codes, retirement dates and exam guides.
+  - name: Free cloud courses (Citadel Cloud Management)
+    url: https://www.citadelcloudmanagement.com/free-courses
+    about: Structured study paths from the guide's maintainers.

@@ -1,0 +1,30 @@
+name: Outdated exam info
+description: An exam code, retirement, format or study detail in the guide is out of date
+labels: [outdated]
+body:
+  - type: input
+    id: exam
+    attributes:
+      label: Which certification / section?
+      placeholder: e.g. SysOps Administrator Associate (SOA-C02)
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What the guide says now
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official AWS source (aws.amazon.com link)
+      description: Exam facts are only changed with an official source.
+    validations:
+      required: true
