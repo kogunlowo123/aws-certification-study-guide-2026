@@ -49,7 +49,7 @@ The most comprehensive, community-maintained AWS certification study guide. Ever
 4. **Do hands-on labs** -- reading alone will not pass you.
 5. **Take practice exams** at least two weeks before your test date to identify gaps.
 
-> For structured, instructor-guided versions of these study paths with hands-on projects and career support, check out the [free cloud courses at Citadel Cloud Management](https://www.citadelcloudmanagement.com/pages/free-courses).
+> For structured, instructor-guided versions of these study paths with hands-on projects and career support, check out the [free cloud courses at Citadel Cloud Management](https://www.citadelcloudmanagement.com/free-courses).
 
 ---
 
@@ -190,7 +190,7 @@ The most comprehensive, community-maintained AWS certification study guide. Ever
 - Know when to use SQS vs. SNS vs. EventBridge -- this comes up repeatedly.
 - Understand S3 storage classes and lifecycle policies cold.
 
-> For architecture blueprints that demonstrate real-world AWS design patterns, see the [Architecture Blueprints collection](https://www.citadelcloudmanagement.com/collections/architecture-blueprints) on Citadel Cloud Management.
+> For architecture blueprints that demonstrate real-world AWS design patterns, see the [Architecture Blueprints collection](https://www.citadelcloudmanagement.com/resources) on Citadel Cloud Management.
 
 ---
 
@@ -335,7 +335,7 @@ The most comprehensive, community-maintained AWS certification study guide. Ever
 - Know Transit Gateway vs. VPC Peering vs. PrivateLink decision matrix.
 - Study cross-region replication patterns for every data service (S3, DynamoDB, Aurora, EFS).
 
-> For deep-dive architecture patterns and real-world reference designs, see [Citadel's Architecture Blueprints](https://www.citadelcloudmanagement.com/collections/architecture-blueprints).
+> For deep-dive architecture patterns and real-world reference designs, see [Citadel's Architecture Blueprints](https://www.citadelcloudmanagement.com/resources).
 
 ---
 
@@ -521,7 +521,7 @@ Month 7-10: Data Engineer Associate (DEA-C01)
 Month 11-16: ML Engineer Associate or ML Specialty
 ```
 
-> For structured learning paths with mentorship and career guidance, Citadel Cloud Management offers [free cloud courses](https://www.citadelcloudmanagement.com/pages/free-courses) covering AWS, Azure, GCP, and DevOps fundamentals.
+> For structured learning paths with mentorship and career guidance, Citadel Cloud Management offers [free cloud courses](https://www.citadelcloudmanagement.com/free-courses) covering AWS, Azure, GCP, and DevOps fundamentals.
 
 ---
 
@@ -570,6 +570,8 @@ Month 11-16: ML Engineer Associate or ML Specialty
 ## Contributing
 
 This guide is maintained by the community. Contributions are welcome.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules. Exam facts need an official `aws.amazon.com` source. The issue templates cover outdated exam info, broken links and resource suggestions. To report a malicious or hijacked link, see [SECURITY.md](SECURITY.md).
 
 ### How to Contribute
 
