@@ -457,6 +457,7 @@ If you cannot score 75%+ on practice exams two weeks before your test date, post
 | Whizlabs Free Tests | 25 per cert | Good explanations | Free |
 | ExamTopics Community | Varies | Community-validated | Free (with ads) |
 | DigitalCloud Free Practice | 10-20 per cert | Scenario-based | Free |
+| [Well-Architected](https://wellarchitected.notloudlabs.com) | 147 scenarios | Build the architecture on a canvas instead of picking an answer, scored check-by-check against a reference architecture, no signup | Free |
 
 > **Warning:** Never use braindumps. AWS actively changes questions, and memorizing answers without understanding will fail you. More importantly, it violates the AWS certification agreement.
 
